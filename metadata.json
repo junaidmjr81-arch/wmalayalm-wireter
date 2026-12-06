@@ -1,0 +1,6 @@
+{
+  "name": "Swaram — Malayalam Voice Studio",
+  "description": "Create expressive Malayalam voiceovers, dual-speaker dialogues, and real-time Malayalam voice conversations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
